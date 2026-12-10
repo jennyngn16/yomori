@@ -23,6 +23,12 @@
           "title": "Chapter 2",
           "file": "data/stories/suspect-x/en-a1-a2/ch02.json",
           "dictionary": "data/stories/suspect-x/en-a1-a2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3",
+          "file": "data/stories/suspect-x/en-a1-a2/ch03.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch03-dictionary.json"
         }
       ]
     }
