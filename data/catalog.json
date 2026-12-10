@@ -1,1 +1,24 @@
-{"schema_version":"1.0.0","stories":[]}
+{
+  "schema_version": "1.0.0",
+  "stories": [
+    {
+      "id": "suspect-x-en-a1-a2",
+      "title": "The Devotion of Suspect X",
+      "author": "Keigo Higashino",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "A1-A2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/suspect-x/en-a1-a2/ch01.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch01-dictionary.json"
+        }
+      ]
+    }
+  ]
+}
