@@ -29,6 +29,18 @@
           "title": "Chapter 3",
           "file": "data/stories/suspect-x/en-a1-a2/ch03.json",
           "dictionary": "data/stories/suspect-x/en-a1-a2/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "Chapter 4",
+          "file": "data/stories/suspect-x/en-a1-a2/ch04.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch04-dictionary.json"
+        },
+        {
+          "id": "ch05",
+          "title": "Chapter 5",
+          "file": "data/stories/suspect-x/en-a1-a2/ch05.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch05-dictionary.json"
         }
       ]
     }
