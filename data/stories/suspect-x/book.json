@@ -5,10 +5,15 @@
     "en": "The Devotion of Suspect X",
     "ja": "容疑者Xの献身"
   },
-  "author": "Keigo Higashino",
+  "author": {
+    "vi": "Keigo Higashino",
+    "en": "Keigo Higashino",
+    "ja": "東野圭吾"
+  },
   "subtitle": {
-    "vi": "Bản tiếng Anh dùng để học ngoại ngữ",
-    "en": "English reading edition"
+    "vi": "Phía sau nghi can X",
+    "en": "English reading edition",
+    "ja": "Phía sau nghi can X"
   },
   "genre": [
     "mystery"

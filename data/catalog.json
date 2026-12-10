@@ -43,6 +43,63 @@
           "dictionary": "data/stories/suspect-x/en-a1-a2/ch05-dictionary.json"
         }
       ]
+    },
+    {
+      "id": "suspect-x-ja-n4-n3",
+      "title": "容疑者Xの献身",
+      "author": "東野圭吾",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N4-N3",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第1章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch01.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "suspect-x-ja-n3-n2",
+      "title": "容疑者Xの献身",
+      "author": "東野圭吾",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N3-N2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第1章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch01.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "suspect-x-ja-n2-n1",
+      "title": "容疑者Xの献身",
+      "author": "東野圭吾",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N2-N1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第1章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch01.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch01-dictionary.json"
+        }
+      ]
     }
   ]
 }

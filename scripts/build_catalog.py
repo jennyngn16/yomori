@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STORIES = ROOT / "data" / "stories"
 OUT = ROOT / "data" / "catalog.json"
-LEVELS = {"en": {"A1","A2","A1-A2","B1","B2","C1","C2"}, "ja": {"N5","N4","N3","N2","N1","N4-N3","N3-N2","N2-N1"}}
+LEVELS = {"en": {"A1-A2","B1","B2","C1"}, "ja": {"N4-N3","N3-N2","N2-N1"}}
 SAFE = re.compile(r"^[a-zA-Z0-9_-]+$")
 CHAPTER = re.compile(r"^ch(\d+)\.json$")
 GROUPS = ("vocabulary","grammar","words","phrases","vocabulary_entries","grammar_entries")
