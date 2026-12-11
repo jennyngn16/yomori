@@ -171,6 +171,12 @@
           "title": "第一章 列車の大切な客",
           "file": "data/stories/orient-express/ja-n4-n3/ch01.json",
           "dictionary": "data/stories/orient-express/ja-n4-n3/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "第二章 トカトリアン・ホテル",
+          "file": "data/stories/orient-express/ja-n4-n3/ch02.json",
+          "dictionary": "data/stories/orient-express/ja-n4-n3/ch02-dictionary.json"
         }
       ]
     },
@@ -190,6 +196,12 @@
           "title": "第一章 列車の大切な客",
           "file": "data/stories/orient-express/ja-n3-n2/ch01.json",
           "dictionary": "data/stories/orient-express/ja-n3-n2/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "第二章 トカトリアン・ホテル",
+          "file": "data/stories/orient-express/ja-n3-n2/ch02.json",
+          "dictionary": "data/stories/orient-express/ja-n3-n2/ch02-dictionary.json"
         }
       ]
     },
@@ -209,6 +221,88 @@
           "title": "第一章 列車の賓客",
           "file": "data/stories/orient-express/ja-n2-n1/ch01.json",
           "dictionary": "data/stories/orient-express/ja-n2-n1/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "第二章 トカトリアン・ホテル",
+          "file": "data/stories/orient-express/ja-n2-n1/ch02.json",
+          "dictionary": "data/stories/orient-express/ja-n2-n1/ch02-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-en-a1-a2",
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "A1-A2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "CHAPTER 1 – AN IMPORTANT PASSENGER ON THE TRAIN",
+          "file": "data/stories/orient-express/en-a1-a2/ch01.json",
+          "dictionary": "data/stories/orient-express/en-a1-a2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-en-b1",
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "CHAPTER 1 – AN IMPORTANT PASSENGER ON THE TRAIN",
+          "file": "data/stories/orient-express/en-b1/ch01.json",
+          "dictionary": "data/stories/orient-express/en-b1/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-en-b2",
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "CHAPTER 1 – AN IMPORTANT PASSENGER ON THE TRAIN",
+          "file": "data/stories/orient-express/en-b2/ch01.json",
+          "dictionary": "data/stories/orient-express/en-b2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-en-c1",
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "C1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "CHAPTER 1 – A DISTINGUISHED PASSENGER ABOARD THE TRAIN",
+          "file": "data/stories/orient-express/en-c1/ch01.json",
+          "dictionary": "data/stories/orient-express/en-c1/ch01-dictionary.json"
         }
       ]
     }
