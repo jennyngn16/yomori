@@ -183,6 +183,24 @@
           "title": "第三章 ポアロは依頼を断る",
           "file": "data/stories/orient-express/ja-n4-n3/ch03.json",
           "dictionary": "data/stories/orient-express/ja-n4-n3/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章 夜中の叫び声",
+          "file": "data/stories/orient-express/ja-n4-n3/ch04.json",
+          "dictionary": "data/stories/orient-express/ja-n4-n3/ch04-dictionary.json"
+        },
+        {
+          "id": "ch05",
+          "title": "第五章 殺人事件",
+          "file": "data/stories/orient-express/ja-n4-n3/ch05.json",
+          "dictionary": "data/stories/orient-express/ja-n4-n3/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章 女が犯人なのか？",
+          "file": "data/stories/orient-express/ja-n4-n3/ch06.json",
+          "dictionary": "data/stories/orient-express/ja-n4-n3/ch06-dictionary.json"
         }
       ]
     },
@@ -214,6 +232,24 @@
           "title": "第三章 ポアロは依頼を断る",
           "file": "data/stories/orient-express/ja-n3-n2/ch03.json",
           "dictionary": "data/stories/orient-express/ja-n3-n2/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章 夜中の叫び声",
+          "file": "data/stories/orient-express/ja-n3-n2/ch04.json",
+          "dictionary": "data/stories/orient-express/ja-n3-n2/ch04-dictionary.json"
+        },
+        {
+          "id": "ch05",
+          "title": "第五章 殺人事件",
+          "file": "data/stories/orient-express/ja-n3-n2/ch05.json",
+          "dictionary": "data/stories/orient-express/ja-n3-n2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章 女が犯人なのか？",
+          "file": "data/stories/orient-express/ja-n3-n2/ch06.json",
+          "dictionary": "data/stories/orient-express/ja-n3-n2/ch06-dictionary.json"
         }
       ]
     },
@@ -245,6 +281,24 @@
           "title": "第三章 ポアロは依頼を断る",
           "file": "data/stories/orient-express/ja-n2-n1/ch03.json",
           "dictionary": "data/stories/orient-express/ja-n2-n1/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章 夜中の叫び声",
+          "file": "data/stories/orient-express/ja-n2-n1/ch04.json",
+          "dictionary": "data/stories/orient-express/ja-n2-n1/ch04-dictionary.json"
+        },
+        {
+          "id": "ch05",
+          "title": "第五章 殺人事件",
+          "file": "data/stories/orient-express/ja-n2-n1/ch05.json",
+          "dictionary": "data/stories/orient-express/ja-n2-n1/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章 女が犯人なのか？",
+          "file": "data/stories/orient-express/ja-n2-n1/ch06.json",
+          "dictionary": "data/stories/orient-express/ja-n2-n1/ch06-dictionary.json"
         }
       ]
     },
@@ -270,6 +324,12 @@
           "title": "CHAPTER 2 – THE TOKATLIAN HOTEL",
           "file": "data/stories/orient-express/en-a1-a2/ch02.json",
           "dictionary": "data/stories/orient-express/en-a1-a2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "CHAPTER 3 – POIROT SAYS NO TO AN OFFER",
+          "file": "data/stories/orient-express/en-a1-a2/ch03.json",
+          "dictionary": "data/stories/orient-express/en-a1-a2/ch03-dictionary.json"
         }
       ]
     },
@@ -295,6 +355,12 @@
           "title": "CHAPTER 2 – THE TOKATLIAN HOTEL",
           "file": "data/stories/orient-express/en-b1/ch02.json",
           "dictionary": "data/stories/orient-express/en-b1/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "CHAPTER 3 – POIROT TURNS DOWN AN OFFER",
+          "file": "data/stories/orient-express/en-b1/ch03.json",
+          "dictionary": "data/stories/orient-express/en-b1/ch03-dictionary.json"
         }
       ]
     },
@@ -320,6 +386,12 @@
           "title": "CHAPTER 2 – THE TOKATLIAN HOTEL",
           "file": "data/stories/orient-express/en-b2/ch02.json",
           "dictionary": "data/stories/orient-express/en-b2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "CHAPTER 3 – POIROT TURNS DOWN AN OFFER",
+          "file": "data/stories/orient-express/en-b2/ch03.json",
+          "dictionary": "data/stories/orient-express/en-b2/ch03-dictionary.json"
         }
       ]
     },
@@ -345,6 +417,12 @@
           "title": "CHAPTER 2 – THE TOKATLIAN HOTEL",
           "file": "data/stories/orient-express/en-c1/ch02.json",
           "dictionary": "data/stories/orient-express/en-c1/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "CHAPTER 3 – POIROT DECLINES A PROPOSITION",
+          "file": "data/stories/orient-express/en-c1/ch03.json",
+          "dictionary": "data/stories/orient-express/en-c1/ch03-dictionary.json"
         }
       ]
     }
