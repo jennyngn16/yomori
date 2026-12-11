@@ -154,6 +154,63 @@
           "dictionary": "data/stories/suspect-x/ja-n2-n1/ch04-dictionary.json"
         }
       ]
+    },
+    {
+      "id": "orient-express-ja-n4-n3",
+      "title": "オリエント急行の殺人",
+      "author": "アガサ・クリスティー",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N4-N3",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第一章 列車の大切な客",
+          "file": "data/stories/orient-express/ja-n4-n3/ch01.json",
+          "dictionary": "data/stories/orient-express/ja-n4-n3/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-ja-n3-n2",
+      "title": "オリエント急行の殺人",
+      "author": "アガサ・クリスティー",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N3-N2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第一章 列車の大切な客",
+          "file": "data/stories/orient-express/ja-n3-n2/ch01.json",
+          "dictionary": "data/stories/orient-express/ja-n3-n2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "orient-express-ja-n2-n1",
+      "title": "オリエント急行の殺人",
+      "author": "アガサ・クリスティー",
+      "subtitle": "Án mạng trên chuyến tàu tốc hành phương Đông",
+      "genre": [
+        "mystery"
+      ],
+      "language": "ja",
+      "level": "N2-N1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "第一章 列車の賓客",
+          "file": "data/stories/orient-express/ja-n2-n1/ch01.json",
+          "dictionary": "data/stories/orient-express/ja-n2-n1/ch01-dictionary.json"
+        }
+      ]
     }
   ]
 }

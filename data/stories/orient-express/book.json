@@ -1,0 +1,20 @@
+{
+  "id": "orient-express",
+  "title": {
+    "vi": "Án mạng trên chuyến tàu tốc hành phương Đông",
+    "en": "Murder on the Orient Express",
+    "ja": "オリエント急行の殺人"
+  },
+  "author": {
+    "vi": "Agatha Christie",
+    "en": "Agatha Christie",
+    "ja": "アガサ・クリスティー"
+  },
+  "subtitle": {
+    "vi": "Án mạng trên chuyến tàu tốc hành phương Đông",
+    "ja": "Án mạng trên chuyến tàu tốc hành phương Đông"
+  },
+  "genre": [
+    "mystery"
+  ]
+}
