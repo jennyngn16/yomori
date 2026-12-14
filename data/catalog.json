@@ -41,6 +41,12 @@
           "title": "Chapter 5",
           "file": "data/stories/suspect-x/en-a1-a2/ch05.json",
           "dictionary": "data/stories/suspect-x/en-a1-a2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/suspect-x/en-a1-a2/ch06.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch06-dictionary.json"
         }
       ]
     },
@@ -441,6 +447,63 @@
           "title": "CHAPTER 3 – POIROT DECLINES A PROPOSITION",
           "file": "data/stories/orient-express/en-c1/ch03.json",
           "dictionary": "data/stories/orient-express/en-c1/ch03-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "suspect-x-en-b1",
+      "title": "The Devotion of Suspect X",
+      "author": "Keigo Higashino",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B1",
+      "chapters": [
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/suspect-x/en-b1/ch06.json",
+          "dictionary": "data/stories/suspect-x/en-b1/ch06-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "suspect-x-en-b2",
+      "title": "The Devotion of Suspect X",
+      "author": "Keigo Higashino",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B2",
+      "chapters": [
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/suspect-x/en-b2/ch06.json",
+          "dictionary": "data/stories/suspect-x/en-b2/ch06-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "suspect-x-en-c1",
+      "title": "The Devotion of Suspect X",
+      "author": "Keigo Higashino",
+      "subtitle": "Phía sau nghi can X",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "C1",
+      "chapters": [
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/suspect-x/en-c1/ch06.json",
+          "dictionary": "data/stories/suspect-x/en-c1/ch06-dictionary.json"
         }
       ]
     }
