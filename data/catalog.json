@@ -679,6 +679,12 @@
           "title": "第五章　思い出す日々",
           "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch05.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章　離れて、また一つに",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch06.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch06-dictionary.json"
         }
       ]
     },
@@ -722,6 +728,12 @@
           "title": "第五章　回想",
           "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch05.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章　離れて、また結ばれて",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch06.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch06-dictionary.json"
         }
       ]
     },
@@ -765,6 +777,12 @@
           "title": "第五章　回想",
           "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch05.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第六章　離合",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch06.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch06-dictionary.json"
         }
       ]
     },
