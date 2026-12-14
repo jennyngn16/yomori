@@ -667,6 +667,12 @@
           "title": "第三章　接近",
           "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch03.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章　運命",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch04.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch04-dictionary.json"
         }
       ]
     },
@@ -698,6 +704,12 @@
           "title": "第三章　接近",
           "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch03.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章　運命",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch04.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch04-dictionary.json"
         }
       ]
     },
@@ -729,6 +741,12 @@
           "title": "第三章　接近",
           "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch03.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第四章　運命",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch04.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch04-dictionary.json"
         }
       ]
     },
