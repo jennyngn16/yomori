@@ -90,6 +90,24 @@
           "title": "第5章",
           "file": "data/stories/suspect-x/ja-n4-n3/ch05.json",
           "dictionary": "data/stories/suspect-x/ja-n4-n3/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第6章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch06.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "第7章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch07.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch07-dictionary.json"
+        },
+        {
+          "id": "ch08",
+          "title": "第8章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch08.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch08-dictionary.json"
         }
       ]
     },
@@ -133,6 +151,24 @@
           "title": "第5章",
           "file": "data/stories/suspect-x/ja-n3-n2/ch05.json",
           "dictionary": "data/stories/suspect-x/ja-n3-n2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第6章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch06.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "第7章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch07.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch07-dictionary.json"
+        },
+        {
+          "id": "ch08",
+          "title": "第8章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch08.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch08-dictionary.json"
         }
       ]
     },
@@ -176,6 +212,24 @@
           "title": "第5章",
           "file": "data/stories/suspect-x/ja-n2-n1/ch05.json",
           "dictionary": "data/stories/suspect-x/ja-n2-n1/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "第6章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch06.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "第7章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch07.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch07-dictionary.json"
+        },
+        {
+          "id": "ch08",
+          "title": "第8章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch08.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch08-dictionary.json"
         }
       ]
     },
