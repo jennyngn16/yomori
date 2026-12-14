@@ -661,6 +661,12 @@
           "title": "第二章　変化",
           "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch02.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "第三章　接近",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch03.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n4-n3/ch03-dictionary.json"
         }
       ]
     },
@@ -686,6 +692,12 @@
           "title": "第二章　変化",
           "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch02.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "第三章　接近",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch03.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n3-n2/ch03-dictionary.json"
         }
       ]
     },
@@ -711,6 +723,12 @@
           "title": "第二章　変化",
           "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch02.json",
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "第三章　接近",
+          "file": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch03.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch03-dictionary.json"
         }
       ]
     }
