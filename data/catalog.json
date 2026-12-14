@@ -731,6 +731,106 @@
           "dictionary": "data/stories/ben-nhau-tron-doi/ja-n2-n1/ch03-dictionary.json"
         }
       ]
+    },
+    {
+      "id": "ben-nhau-tron-doi-en-a1-a2",
+      "title": "My Sunshine",
+      "author": "Gu Man",
+      "subtitle": "Bên nhau trọn đời",
+      "genre": [
+        "romance"
+      ],
+      "language": "en",
+      "level": "A1-A2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1 – Meeting Again",
+          "file": "data/stories/ben-nhau-tron-doi/en-a1-a2/ch01.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-a1-a2/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "Chapter 2 – Something Different",
+          "file": "data/stories/ben-nhau-tron-doi/en-a1-a2/ch02.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-a1-a2/ch02-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "ben-nhau-tron-doi-en-b1",
+      "title": "My Sunshine",
+      "author": "Gu Man",
+      "subtitle": "Bên nhau trọn đời",
+      "genre": [
+        "romance"
+      ],
+      "language": "en",
+      "level": "B1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1 – Meeting Again",
+          "file": "data/stories/ben-nhau-tron-doi/en-b1/ch01.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-b1/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "Chapter 2 – A Change",
+          "file": "data/stories/ben-nhau-tron-doi/en-b1/ch02.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-b1/ch02-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "ben-nhau-tron-doi-en-b2",
+      "title": "My Sunshine",
+      "author": "Gu Man",
+      "subtitle": "Bên nhau trọn đời",
+      "genre": [
+        "romance"
+      ],
+      "language": "en",
+      "level": "B2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1 – Meeting Again",
+          "file": "data/stories/ben-nhau-tron-doi/en-b2/ch01.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-b2/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "Chapter 2 – A Change",
+          "file": "data/stories/ben-nhau-tron-doi/en-b2/ch02.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-b2/ch02-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "ben-nhau-tron-doi-en-c1",
+      "title": "My Sunshine",
+      "author": "Gu Man",
+      "subtitle": "Bên nhau trọn đời",
+      "genre": [
+        "romance"
+      ],
+      "language": "en",
+      "level": "C1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1 – Meeting Again",
+          "file": "data/stories/ben-nhau-tron-doi/en-c1/ch01.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-c1/ch01-dictionary.json"
+        },
+        {
+          "id": "ch02",
+          "title": "Chapter 2 – A Change",
+          "file": "data/stories/ben-nhau-tron-doi/en-c1/ch02.json",
+          "dictionary": "data/stories/ben-nhau-tron-doi/en-c1/ch02-dictionary.json"
+        }
+      ]
     }
   ]
 }
