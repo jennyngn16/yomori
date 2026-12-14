@@ -47,6 +47,12 @@
           "title": "Chapter 6",
           "file": "data/stories/suspect-x/en-a1-a2/ch06.json",
           "dictionary": "data/stories/suspect-x/en-a1-a2/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "The Devotion of Suspect X — Chapter 7",
+          "file": "data/stories/suspect-x/en-a1-a2/ch07.json",
+          "dictionary": "data/stories/suspect-x/en-a1-a2/ch07-dictionary.json"
         }
       ]
     },
@@ -520,6 +526,12 @@
           "title": "Chapter 6",
           "file": "data/stories/suspect-x/en-b1/ch06.json",
           "dictionary": "data/stories/suspect-x/en-b1/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "The Devotion of Suspect X — Chapter 7",
+          "file": "data/stories/suspect-x/en-b1/ch07.json",
+          "dictionary": "data/stories/suspect-x/en-b1/ch07-dictionary.json"
         }
       ]
     },
@@ -539,6 +551,12 @@
           "title": "Chapter 6",
           "file": "data/stories/suspect-x/en-b2/ch06.json",
           "dictionary": "data/stories/suspect-x/en-b2/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "The Devotion of Suspect X — Chapter 7",
+          "file": "data/stories/suspect-x/en-b2/ch07.json",
+          "dictionary": "data/stories/suspect-x/en-b2/ch07-dictionary.json"
         }
       ]
     },
@@ -558,6 +576,12 @@
           "title": "Chapter 6",
           "file": "data/stories/suspect-x/en-c1/ch06.json",
           "dictionary": "data/stories/suspect-x/en-c1/ch06-dictionary.json"
+        },
+        {
+          "id": "ch07",
+          "title": "The Devotion of Suspect X — Chapter 7",
+          "file": "data/stories/suspect-x/en-c1/ch07.json",
+          "dictionary": "data/stories/suspect-x/en-c1/ch07-dictionary.json"
         }
       ]
     }
