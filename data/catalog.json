@@ -955,6 +955,12 @@
           "title": "Chapter 5",
           "file": "data/stories/guilt-without-proof/en-a1-a2/ch05.json",
           "dictionary": "data/stories/guilt-without-proof/en-a1-a2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/guilt-without-proof/en-a1-a2/ch06.json",
+          "dictionary": "data/stories/guilt-without-proof/en-a1-a2/ch06-dictionary.json"
         }
       ]
     },
@@ -1003,6 +1009,12 @@
           "title": "Chapter 5",
           "file": "data/stories/guilt-without-proof/en-b1/ch05.json",
           "dictionary": "data/stories/guilt-without-proof/en-b1/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/guilt-without-proof/en-b1/ch06.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b1/ch06-dictionary.json"
         }
       ]
     },
@@ -1051,6 +1063,12 @@
           "title": "Chapter 5",
           "file": "data/stories/guilt-without-proof/en-b2/ch05.json",
           "dictionary": "data/stories/guilt-without-proof/en-b2/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/guilt-without-proof/en-b2/ch06.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b2/ch06-dictionary.json"
         }
       ]
     },
@@ -1099,6 +1117,12 @@
           "title": "Chapter 5",
           "file": "data/stories/guilt-without-proof/en-c1/ch05.json",
           "dictionary": "data/stories/guilt-without-proof/en-c1/ch05-dictionary.json"
+        },
+        {
+          "id": "ch06",
+          "title": "Chapter 6",
+          "file": "data/stories/guilt-without-proof/en-c1/ch06.json",
+          "dictionary": "data/stories/guilt-without-proof/en-c1/ch06-dictionary.json"
         }
       ]
     }
