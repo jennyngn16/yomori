@@ -921,6 +921,12 @@
       "level": "A1-A2",
       "chapters": [
         {
+          "id": "ch00",
+          "title": "Prologue – Lời dẫn",
+          "file": "data/stories/guilt-without-proof/en-a1-a2/ch00.json",
+          "dictionary": "data/stories/guilt-without-proof/en-a1-a2/ch00-dictionary.json"
+        },
+        {
           "id": "ch01",
           "title": "Chapter 1",
           "file": "data/stories/guilt-without-proof/en-a1-a2/ch01.json",
@@ -938,6 +944,12 @@
       "language": "en",
       "level": "B1",
       "chapters": [
+        {
+          "id": "ch00",
+          "title": "Prologue – Lời dẫn",
+          "file": "data/stories/guilt-without-proof/en-b1/ch00.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b1/ch00-dictionary.json"
+        },
         {
           "id": "ch01",
           "title": "Chapter 1",
@@ -957,6 +969,12 @@
       "level": "B2",
       "chapters": [
         {
+          "id": "ch00",
+          "title": "Prologue – Lời dẫn",
+          "file": "data/stories/guilt-without-proof/en-b2/ch00.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b2/ch00-dictionary.json"
+        },
+        {
           "id": "ch01",
           "title": "Chapter 1",
           "file": "data/stories/guilt-without-proof/en-b2/ch01.json",
@@ -974,6 +992,12 @@
       "language": "en",
       "level": "C1",
       "chapters": [
+        {
+          "id": "ch00",
+          "title": "Prologue – Lời dẫn",
+          "file": "data/stories/guilt-without-proof/en-c1/ch00.json",
+          "dictionary": "data/stories/guilt-without-proof/en-c1/ch00-dictionary.json"
+        },
         {
           "id": "ch01",
           "title": "Chapter 1",
