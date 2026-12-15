@@ -1185,6 +1185,86 @@
           "dictionary": "data/stories/love-me-if-you-dare/ja-n2-n1/ch01-dictionary.json"
         }
       ]
+    },
+    {
+      "id": "love-me-if-you-dare-en-a1-a2",
+      "title": "Love Me If You Dare",
+      "author": "Ding Mo",
+      "subtitle": "Hãy nhắm mắt khi anh đến",
+      "genre": [
+        "mystery",
+        "romance"
+      ],
+      "language": "en",
+      "level": "A1-A2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/love-me-if-you-dare/en-a1-a2/ch01.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-a1-a2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "love-me-if-you-dare-en-b1",
+      "title": "Love Me If You Dare",
+      "author": "Ding Mo",
+      "subtitle": "Hãy nhắm mắt khi anh đến",
+      "genre": [
+        "mystery",
+        "romance"
+      ],
+      "language": "en",
+      "level": "B1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/love-me-if-you-dare/en-b1/ch01.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-b1/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "love-me-if-you-dare-en-b2",
+      "title": "Love Me If You Dare",
+      "author": "Ding Mo",
+      "subtitle": "Hãy nhắm mắt khi anh đến",
+      "genre": [
+        "mystery",
+        "romance"
+      ],
+      "language": "en",
+      "level": "B2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/love-me-if-you-dare/en-b2/ch01.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-b2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "love-me-if-you-dare-en-c1",
+      "title": "Love Me If You Dare",
+      "author": "Ding Mo",
+      "subtitle": "Hãy nhắm mắt khi anh đến",
+      "genre": [
+        "mystery",
+        "romance"
+      ],
+      "language": "en",
+      "level": "C1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/love-me-if-you-dare/en-c1/ch01.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-c1/ch01-dictionary.json"
+        }
+      ]
     }
   ]
 }
