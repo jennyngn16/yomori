@@ -909,6 +909,78 @@
           "dictionary": "data/stories/ben-nhau-tron-doi/en-c1/ch03-dictionary.json"
         }
       ]
+    },
+    {
+      "id": "guilt-without-proof-en-a1-a2",
+      "title": "Guilt Without Proof",
+      "subtitle": "Tội lỗi không chứng cứ",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "A1-A2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/guilt-without-proof/en-a1-a2/ch01.json",
+          "dictionary": "data/stories/guilt-without-proof/en-a1-a2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "guilt-without-proof-en-b1",
+      "title": "Guilt Without Proof",
+      "subtitle": "Tội lỗi không chứng cứ",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/guilt-without-proof/en-b1/ch01.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b1/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "guilt-without-proof-en-b2",
+      "title": "Guilt Without Proof",
+      "subtitle": "Tội lỗi không chứng cứ",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "B2",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/guilt-without-proof/en-b2/ch01.json",
+          "dictionary": "data/stories/guilt-without-proof/en-b2/ch01-dictionary.json"
+        }
+      ]
+    },
+    {
+      "id": "guilt-without-proof-en-c1",
+      "title": "Guilt Without Proof",
+      "subtitle": "Tội lỗi không chứng cứ",
+      "genre": [
+        "mystery"
+      ],
+      "language": "en",
+      "level": "C1",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "data/stories/guilt-without-proof/en-c1/ch01.json",
+          "dictionary": "data/stories/guilt-without-proof/en-c1/ch01-dictionary.json"
+        }
+      ]
     }
   ]
 }

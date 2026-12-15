@@ -1,0 +1,1927 @@
+{
+  "kind": "chapter",
+  "schema_version": "2.0.0",
+  "language": "en",
+  "book_id": "guilt_without_proof",
+  "chapter_id": "guilt_without_proof_ch01",
+  "chapter_number": 1,
+  "title": "Guilt Without Proof — Chapter 1",
+  "level": "B2",
+  "offset_unit": "UTF-16 code units (start inclusive, end exclusive)",
+  "source_text": "Chapter 1\n\nLuo Wen had once served as head of the Forensic Science Division of the Ning City Police Department and as a member of the provincial police's criminal investigation expert panel. One day, upon returning from a business trip, he discovered that his wife and daughter had vanished under mysterious circumstances. For years, he has devoted himself to the exhausting search for the truth behind their disappearance.\n\nOver the past three years, Hang City has been struck by a series of murders. After each killing, the perpetrator left behind a sheet of paper on the ground, bearing the same words printed in huge letters: “Come and catch me.” This brazen public challenge to the police immediately provoked outrage among senior police officials. A provincial police chief slammed his hand on the desk and ordered a manhunt for the killer. Yet a special investigation team was set up on four separate occasions, only to be disbanded each time. The case remains unsolved to this day.\n\nZhu Huiru ran a small noodle shop in Hang City, where she had long endured harassment from a local thug. One day, she and her friend Guo Yu accidentally killed him. Overwhelmed by this unexpected turn of events, the two ordinary citizens found themselves at a complete loss. As they hesitated over whether to turn themselves in, a middle-aged man appeared before them and suggested that there might be another way out.\n\nThe killing of a petty criminal seemed, at first glance, to be a remarkably straightforward case. However, as the police delved deeper into the investigation, they gradually realized that the adversary they were facing this time was likely to be far more formidable than they had anticipated. Moreover, the case appeared to have some connection to the string of murders committed over the previous three years.\n\nJust as the investigation was approaching a dead end, Yan Liang, a renowned expert in the application of logic to criminal investigations, joined the inquiry. His reputation extended throughout the province. Yet as he peeled back the layers of the mystery and drew closer to the truth, he discovered something that sent a shiver down his spine: the killer's true motive.",
+  "sentences": [
+    {
+      "id": "s0001",
+      "paragraph_id": "p001",
+      "start": 11,
+      "end": 190,
+      "text": "Luo Wen had once served as head of the Forensic Science Division of the Ning City Police Department and as a member of the provincial police's criminal investigation expert panel.",
+      "reading_units": [
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "once",
+          "entry_id": "v692cbf14"
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "surface": "served as",
+          "entry_id": "v04609696"
+        },
+        {
+          "start": 27,
+          "end": 31,
+          "surface": "head",
+          "entry_id": "v6574d026"
+        },
+        {
+          "start": 39,
+          "end": 64,
+          "surface": "Forensic Science Division",
+          "entry_id": "v5c1f2ef0"
+        },
+        {
+          "start": 82,
+          "end": 99,
+          "surface": "Police Department",
+          "entry_id": "v938d88ed"
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "Police",
+          "entry_id": "vdc85b1f8"
+        },
+        {
+          "start": 109,
+          "end": 118,
+          "surface": "member of",
+          "entry_id": "vedde895a"
+        },
+        {
+          "start": 123,
+          "end": 133,
+          "surface": "provincial",
+          "entry_id": "vc000b2b0"
+        },
+        {
+          "start": 134,
+          "end": 140,
+          "surface": "police",
+          "entry_id": "vdc85b1f8"
+        },
+        {
+          "start": 143,
+          "end": 178,
+          "surface": "criminal investigation expert panel",
+          "entry_id": "v04337a36"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g99cd47f5",
+          "segments": [
+            {
+              "start": 8,
+              "end": 23,
+              "surface": "had once served"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ hoàn thành: sự việc xảy ra trước một mốc quá khứ khác."
+        },
+        {
+          "entry_id": "g2106ac93",
+          "segments": [
+            {
+              "start": 27,
+              "end": 64,
+              "surface": "head of the Forensic Science Division"
+            }
+          ],
+          "context_explanation_vi": "Cụm of biểu thị quan hệ thuộc về, thành phần hoặc nội dung."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 100,
+              "end": 115,
+              "surface": "and as a member"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 134,
+              "end": 178,
+              "surface": "police's criminal investigation expert panel"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Lạc Vấn từng giữ chức trưởng Ban Kỹ thuật hình sự Sở Công an thành phố Ninh và là thành viên tổ chuyên gia điều tra hình sự của công an tỉnh."
+    },
+    {
+      "id": "s0002",
+      "paragraph_id": "p001",
+      "start": 191,
+      "end": 322,
+      "text": "One day, upon returning from a business trip, he discovered that his wife and daughter had vanished under mysterious circumstances.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "One day",
+          "entry_id": "vf01fdeda"
+        },
+        {
+          "start": 9,
+          "end": 28,
+          "surface": "upon returning from",
+          "entry_id": "v03cfdef5"
+        },
+        {
+          "start": 31,
+          "end": 44,
+          "surface": "business trip",
+          "entry_id": "vc7db4592"
+        },
+        {
+          "start": 49,
+          "end": 59,
+          "surface": "discovered",
+          "entry_id": "vc08a4492"
+        },
+        {
+          "start": 69,
+          "end": 73,
+          "surface": "wife",
+          "entry_id": "v0b4f7473"
+        },
+        {
+          "start": 78,
+          "end": 86,
+          "surface": "daughter",
+          "entry_id": "v5ca5cd26"
+        },
+        {
+          "start": 91,
+          "end": 99,
+          "surface": "vanished",
+          "entry_id": "v2abfcc14"
+        },
+        {
+          "start": 100,
+          "end": 130,
+          "surface": "under mysterious circumstances",
+          "entry_id": "v2f635ea2"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g6b12cc85",
+          "segments": [
+            {
+              "start": 9,
+              "end": 23,
+              "surface": "upon returning"
+            }
+          ],
+          "context_explanation_vi": "Ngay khi thực hiện hành động."
+        },
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 49,
+              "end": 59,
+              "surface": "discovered"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g1b32778e",
+          "segments": [
+            {
+              "start": 60,
+              "end": 130,
+              "surface": "that his wife and daughter had vanished under mysterious circumstances"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề nội dung sau động từ nhận thức, lời nói, phát hiện."
+        },
+        {
+          "entry_id": "g99cd47f5",
+          "segments": [
+            {
+              "start": 87,
+              "end": 99,
+              "surface": "had vanished"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ hoàn thành: sự việc xảy ra trước một mốc quá khứ khác."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 74,
+              "end": 86,
+              "surface": "and daughter"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 65,
+              "end": 73,
+              "surface": "his wife"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Một ngày, ngay khi đi công tác trở về, ông phát hiện vợ và con gái đã biến mất trong hoàn cảnh bí ẩn."
+    },
+    {
+      "id": "s0003",
+      "paragraph_id": "p001",
+      "start": 323,
+      "end": 423,
+      "text": "For years, he has devoted himself to the exhausting search for the truth behind their disappearance.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "For years",
+          "entry_id": "v18a91ec6"
+        },
+        {
+          "start": 18,
+          "end": 36,
+          "surface": "devoted himself to",
+          "entry_id": "vc21a9a40"
+        },
+        {
+          "start": 41,
+          "end": 51,
+          "surface": "exhausting",
+          "entry_id": "v50f9b939"
+        },
+        {
+          "start": 52,
+          "end": 62,
+          "surface": "search for",
+          "entry_id": "v7c2e860b"
+        },
+        {
+          "start": 67,
+          "end": 79,
+          "surface": "truth behind",
+          "entry_id": "v7db9284f"
+        },
+        {
+          "start": 86,
+          "end": 99,
+          "surface": "disappearance",
+          "entry_id": "vdbba08a9"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g82f203ea",
+          "segments": [
+            {
+              "start": 14,
+              "end": 25,
+              "surface": "has devoted"
+            }
+          ],
+          "context_explanation_vi": "Hiện tại hoàn thành: sự việc quá khứ còn liên hệ với hiện tại."
+        },
+        {
+          "entry_id": "g545cda05",
+          "segments": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "For years"
+            }
+          ],
+          "context_explanation_vi": "Trong suốt một khoảng thời gian."
+        },
+        {
+          "entry_id": "g8faa4dcb",
+          "segments": [
+            {
+              "start": 18,
+              "end": 36,
+              "surface": "devoted himself to"
+            }
+          ],
+          "context_explanation_vi": "Dốc sức vào việc gì; to là giới từ."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 80,
+              "end": 99,
+              "surface": "their disappearance"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Suốt nhiều năm, ông đã dốc sức vào cuộc tìm kiếm đầy gian nan nhằm làm rõ sự thật đằng sau sự mất tích của họ."
+    },
+    {
+      "id": "s0004",
+      "paragraph_id": "p002",
+      "start": 425,
+      "end": 501,
+      "text": "Over the past three years, Hang City has been struck by a series of murders.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 25,
+          "surface": "Over the past three years",
+          "entry_id": "va9bed044"
+        },
+        {
+          "start": 41,
+          "end": 55,
+          "surface": "been struck by",
+          "entry_id": "vef3a8bd3"
+        },
+        {
+          "start": 56,
+          "end": 75,
+          "surface": "a series of murders",
+          "entry_id": "v2e1423c3"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g2d8ce0aa",
+          "segments": [
+            {
+              "start": 37,
+              "end": 52,
+              "surface": "has been struck"
+            }
+          ],
+          "context_explanation_vi": "Hiện tại hoàn thành bị động: hành động đã xảy ra, có liên hệ hiện tại."
+        },
+        {
+          "entry_id": "g9085bd6f",
+          "segments": [
+            {
+              "start": 0,
+              "end": 25,
+              "surface": "Over the past three years"
+            }
+          ],
+          "context_explanation_vi": "Trong khoảng thời gian vừa qua; thường đi với hiện tại hoàn thành."
+        },
+        {
+          "entry_id": "g2106ac93",
+          "segments": [
+            {
+              "start": 58,
+              "end": 75,
+              "surface": "series of murders"
+            }
+          ],
+          "context_explanation_vi": "Cụm of biểu thị quan hệ thuộc về, thành phần hoặc nội dung."
+        }
+      ],
+      "translation_vi": "Trong ba năm qua, thành phố Hàng liên tiếp hứng chịu một loạt vụ án mạng."
+    },
+    {
+      "id": "s0005",
+      "paragraph_id": "p002",
+      "start": 502,
+      "end": 650,
+      "text": "After each killing, the perpetrator left behind a sheet of paper on the ground, bearing the same words printed in huge letters: “Come and catch me.”",
+      "reading_units": [
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "killing",
+          "entry_id": "v509e3359"
+        },
+        {
+          "start": 24,
+          "end": 35,
+          "surface": "perpetrator",
+          "entry_id": "vebf3d341"
+        },
+        {
+          "start": 36,
+          "end": 47,
+          "surface": "left behind",
+          "entry_id": "v4b4c390f"
+        },
+        {
+          "start": 48,
+          "end": 64,
+          "surface": "a sheet of paper",
+          "entry_id": "v52311fbf"
+        },
+        {
+          "start": 65,
+          "end": 78,
+          "surface": "on the ground",
+          "entry_id": "v6d1a9396"
+        },
+        {
+          "start": 80,
+          "end": 87,
+          "surface": "bearing",
+          "entry_id": "v2fdeb690"
+        },
+        {
+          "start": 92,
+          "end": 96,
+          "surface": "same",
+          "entry_id": "vf7433884"
+        },
+        {
+          "start": 97,
+          "end": 102,
+          "surface": "words",
+          "entry_id": "ved7ed320"
+        },
+        {
+          "start": 103,
+          "end": 110,
+          "surface": "printed",
+          "entry_id": "v9082fc53"
+        },
+        {
+          "start": 114,
+          "end": 118,
+          "surface": "huge",
+          "entry_id": "v613d569c"
+        },
+        {
+          "start": 119,
+          "end": 126,
+          "surface": "letters",
+          "entry_id": "v6c8e1f79"
+        },
+        {
+          "start": 129,
+          "end": 133,
+          "surface": "Come",
+          "entry_id": "v4484254b"
+        },
+        {
+          "start": 138,
+          "end": 143,
+          "surface": "catch",
+          "entry_id": "vdacf7044"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 36,
+              "end": 47,
+              "surface": "left behind"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g8440e056",
+          "segments": [
+            {
+              "start": 0,
+              "end": 18,
+              "surface": "After each killing"
+            }
+          ],
+          "context_explanation_vi": "Cụm giới từ xác định thời điểm xảy ra sự việc."
+        },
+        {
+          "entry_id": "g0fde8ef7",
+          "segments": [
+            {
+              "start": 6,
+              "end": 18,
+              "surface": "each killing"
+            }
+          ],
+          "context_explanation_vi": "Mỗi người/vật/lần xét riêng lẻ."
+        },
+        {
+          "entry_id": "g948b30f7",
+          "segments": [
+            {
+              "start": 80,
+              "end": 126,
+              "surface": "bearing the same words printed in huge letters"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề phân từ hiện tại bổ sung hành động đồng thời, hoàn cảnh hoặc kết quả."
+        },
+        {
+          "entry_id": "gb44b0c01",
+          "segments": [
+            {
+              "start": 97,
+              "end": 126,
+              "surface": "words printed in huge letters"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề quan hệ rút gọn mang nghĩa bị động."
+        },
+        {
+          "entry_id": "g78264873",
+          "segments": [
+            {
+              "start": 119,
+              "end": 127,
+              "surface": "letters:"
+            }
+          ],
+          "context_explanation_vi": "Dấu hai chấm giới thiệu nội dung cụ thể hoặc lời trích."
+        },
+        {
+          "entry_id": "gb8e305d0",
+          "segments": [
+            {
+              "start": 129,
+              "end": 146,
+              "surface": "Come and catch me"
+            }
+          ],
+          "context_explanation_vi": "Câu mệnh lệnh, yêu cầu trực tiếp."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 134,
+              "end": 143,
+              "surface": "and catch"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        }
+      ],
+      "translation_vi": "Sau mỗi vụ giết người, hung thủ để lại trên mặt đất một tờ giấy mang cùng dòng chữ in rất lớn: “Hãy đến bắt ta.”"
+    },
+    {
+      "id": "s0006",
+      "paragraph_id": "p002",
+      "start": 651,
+      "end": 753,
+      "text": "This brazen public challenge to the police immediately provoked outrage among senior police officials.",
+      "reading_units": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "brazen",
+          "entry_id": "v4007d15b"
+        },
+        {
+          "start": 12,
+          "end": 28,
+          "surface": "public challenge",
+          "entry_id": "vc683a4d4"
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "surface": "police",
+          "entry_id": "vdc85b1f8"
+        },
+        {
+          "start": 43,
+          "end": 54,
+          "surface": "immediately",
+          "entry_id": "v549072f3"
+        },
+        {
+          "start": 55,
+          "end": 71,
+          "surface": "provoked outrage",
+          "entry_id": "v9768f0cc"
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "among",
+          "entry_id": "v6cf9aa20"
+        },
+        {
+          "start": 78,
+          "end": 101,
+          "surface": "senior police officials",
+          "entry_id": "v9db3788f"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "surface": "police",
+          "entry_id": "vdc85b1f8"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 55,
+              "end": 63,
+              "surface": "provoked"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        }
+      ],
+      "translation_vi": "Lời thách thức công khai trắng trợn này lập tức gây phẫn nộ trong giới lãnh đạo cảnh sát."
+    },
+    {
+      "id": "s0007",
+      "paragraph_id": "p002",
+      "start": 754,
+      "end": 846,
+      "text": "A provincial police chief slammed his hand on the desk and ordered a manhunt for the killer.",
+      "reading_units": [
+        {
+          "start": 2,
+          "end": 12,
+          "surface": "provincial",
+          "entry_id": "vc000b2b0"
+        },
+        {
+          "start": 13,
+          "end": 25,
+          "surface": "police chief",
+          "entry_id": "v1b16f574"
+        },
+        {
+          "start": 26,
+          "end": 54,
+          "surface": "slammed his hand on the desk",
+          "entry_id": "v26395aa5"
+        },
+        {
+          "start": 59,
+          "end": 76,
+          "surface": "ordered a manhunt",
+          "entry_id": "v77a9ef47"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "surface": "killer",
+          "entry_id": "vca0ced01"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 26,
+              "end": 33,
+              "surface": "slammed"
+            },
+            {
+              "start": 59,
+              "end": 66,
+              "surface": "ordered"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 55,
+              "end": 66,
+              "surface": "and ordered"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        }
+      ],
+      "translation_vi": "Một lãnh đạo công an tỉnh đập tay xuống bàn và ra lệnh truy lùng hung thủ."
+    },
+    {
+      "id": "s0008",
+      "paragraph_id": "p002",
+      "start": 847,
+      "end": 950,
+      "text": "Yet a special investigation team was set up on four separate occasions, only to be disbanded each time.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "Yet",
+          "entry_id": "v7db07195"
+        },
+        {
+          "start": 6,
+          "end": 32,
+          "surface": "special investigation team",
+          "entry_id": "v59dcee51"
+        },
+        {
+          "start": 37,
+          "end": 43,
+          "surface": "set up",
+          "entry_id": "v529da65c"
+        },
+        {
+          "start": 44,
+          "end": 70,
+          "surface": "on four separate occasions",
+          "entry_id": "v5cf940fa"
+        },
+        {
+          "start": 83,
+          "end": 92,
+          "surface": "disbanded",
+          "entry_id": "vb3dd34f3"
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "surface": "each time",
+          "entry_id": "v12e5155b"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g00a2dd27",
+          "segments": [
+            {
+              "start": 33,
+              "end": 43,
+              "surface": "was set up"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn bị động: chủ ngữ chịu tác động trong quá khứ."
+        },
+        {
+          "entry_id": "gc9580b4c",
+          "segments": [
+            {
+              "start": 72,
+              "end": 92,
+              "surface": "only to be disbanded"
+            }
+          ],
+          "context_explanation_vi": "Kết quả trái mong đợi hoặc đáng thất vọng."
+        },
+        {
+          "entry_id": "g0fde8ef7",
+          "segments": [
+            {
+              "start": 93,
+              "end": 102,
+              "surface": "each time"
+            }
+          ],
+          "context_explanation_vi": "Mỗi người/vật/lần xét riêng lẻ."
+        }
+      ],
+      "translation_vi": "Thế nhưng tổ chuyên án được thành lập vào bốn dịp khác nhau, rồi lần nào cũng bị giải tán."
+    },
+    {
+      "id": "s0009",
+      "paragraph_id": "p002",
+      "start": 951,
+      "end": 989,
+      "text": "The case remains unsolved to this day.",
+      "reading_units": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "case",
+          "entry_id": "v827d6311"
+        },
+        {
+          "start": 9,
+          "end": 25,
+          "surface": "remains unsolved",
+          "entry_id": "vb6d93a4f"
+        },
+        {
+          "start": 26,
+          "end": 37,
+          "surface": "to this day",
+          "entry_id": "vbbc4cd25"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g17f9d7c4",
+          "segments": [
+            {
+              "start": 9,
+              "end": 16,
+              "surface": "remains"
+            }
+          ],
+          "context_explanation_vi": "Hiện tại đơn: trạng thái hoặc sự việc hiện tại, thường xuyên."
+        },
+        {
+          "entry_id": "g99dc5aff",
+          "segments": [
+            {
+              "start": 9,
+              "end": 25,
+              "surface": "remains unsolved"
+            }
+          ],
+          "context_explanation_vi": "Vẫn ở trạng thái nào đó."
+        }
+      ],
+      "translation_vi": "Cho đến nay, vụ án vẫn chưa được phá."
+    },
+    {
+      "id": "s0010",
+      "paragraph_id": "p003",
+      "start": 991,
+      "end": 1095,
+      "text": "Zhu Huiru ran a small noodle shop in Hang City, where she had long endured harassment from a local thug.",
+      "reading_units": [
+        {
+          "start": 10,
+          "end": 33,
+          "surface": "ran a small noodle shop",
+          "entry_id": "vbf042028"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "small",
+          "entry_id": "v486c703b"
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "surface": "long",
+          "entry_id": "vc729a60d"
+        },
+        {
+          "start": 67,
+          "end": 85,
+          "surface": "endured harassment",
+          "entry_id": "vb5932f40"
+        },
+        {
+          "start": 93,
+          "end": 98,
+          "surface": "local",
+          "entry_id": "v53d4bf3e"
+        },
+        {
+          "start": 99,
+          "end": 103,
+          "surface": "thug",
+          "entry_id": "v51288ca3"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 10,
+              "end": 13,
+              "surface": "ran"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "ge08f30fe",
+          "segments": [
+            {
+              "start": 48,
+              "end": 103,
+              "surface": "where she had long endured harassment from a local thug"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề quan hệ bổ nghĩa địa điểm."
+        },
+        {
+          "entry_id": "g99cd47f5",
+          "segments": [
+            {
+              "start": 58,
+              "end": 74,
+              "surface": "had long endured"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ hoàn thành: sự việc xảy ra trước một mốc quá khứ khác."
+        }
+      ],
+      "translation_vi": "Chu Tuệ Như mở một quán mì nhỏ tại thành phố Hàng, nơi cô đã lâu phải chịu sự quấy rối của một tên lưu manh địa phương."
+    },
+    {
+      "id": "s0011",
+      "paragraph_id": "p003",
+      "start": 1096,
+      "end": 1155,
+      "text": "One day, she and her friend Guo Yu accidentally killed him.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "One day",
+          "entry_id": "vf01fdeda"
+        },
+        {
+          "start": 21,
+          "end": 27,
+          "surface": "friend",
+          "entry_id": "v5496bd08"
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "surface": "accidentally",
+          "entry_id": "va885851f"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "surface": "killed",
+          "entry_id": "v4f87e215"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 48,
+              "end": 54,
+              "surface": "killed"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 13,
+              "end": 27,
+              "surface": "and her friend"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 17,
+              "end": 27,
+              "surface": "her friend"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Một ngày, cô và bạn mình là Quách Vũ vô tình giết hắn."
+    },
+    {
+      "id": "s0012",
+      "paragraph_id": "p003",
+      "start": 1156,
+      "end": 1265,
+      "text": "Overwhelmed by this unexpected turn of events, the two ordinary citizens found themselves at a complete loss.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 14,
+          "surface": "Overwhelmed by",
+          "entry_id": "v36360db5"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "unexpected",
+          "entry_id": "v7914bbf6"
+        },
+        {
+          "start": 31,
+          "end": 45,
+          "surface": "turn of events",
+          "entry_id": "v42e616cd"
+        },
+        {
+          "start": 55,
+          "end": 72,
+          "surface": "ordinary citizens",
+          "entry_id": "v16bdb458"
+        },
+        {
+          "start": 73,
+          "end": 89,
+          "surface": "found themselves",
+          "entry_id": "va025ce0c"
+        },
+        {
+          "start": 90,
+          "end": 108,
+          "surface": "at a complete loss",
+          "entry_id": "v9cf75bd3"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "g5651f8d4",
+          "segments": [
+            {
+              "start": 0,
+              "end": 45,
+              "surface": "Overwhelmed by this unexpected turn of events"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề phân từ quá khứ, thường diễn tả trạng thái hoặc nghĩa bị động."
+        },
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 73,
+              "end": 78,
+              "surface": "found"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g4910fb8b",
+          "segments": [
+            {
+              "start": 73,
+              "end": 108,
+              "surface": "found themselves at a complete loss"
+            }
+          ],
+          "context_explanation_vi": "Phát hiện hoặc rơi vào trạng thái nào đó."
+        },
+        {
+          "entry_id": "gdf6625a1",
+          "segments": [
+            {
+              "start": 79,
+              "end": 89,
+              "surface": "themselves"
+            }
+          ],
+          "context_explanation_vi": "Đại từ phản thân chỉ lại chủ ngữ của hành động."
+        }
+      ],
+      "translation_vi": "Choáng váng trước biến cố bất ngờ này, hai người dân bình thường hoàn toàn không biết phải làm gì."
+    },
+    {
+      "id": "s0013",
+      "paragraph_id": "p003",
+      "start": 1266,
+      "end": 1409,
+      "text": "As they hesitated over whether to turn themselves in, a middle-aged man appeared before them and suggested that there might be another way out.",
+      "reading_units": [
+        {
+          "start": 8,
+          "end": 22,
+          "surface": "hesitated over",
+          "entry_id": "vad954001"
+        },
+        {
+          "start": 34,
+          "end": 52,
+          "surface": "turn themselves in",
+          "entry_id": "vaba0b516"
+        },
+        {
+          "start": 56,
+          "end": 71,
+          "surface": "middle-aged man",
+          "entry_id": "v7bbf6946"
+        },
+        {
+          "start": 72,
+          "end": 87,
+          "surface": "appeared before",
+          "entry_id": "ved1b3203"
+        },
+        {
+          "start": 97,
+          "end": 106,
+          "surface": "suggested",
+          "entry_id": "v7d36d61e"
+        },
+        {
+          "start": 127,
+          "end": 142,
+          "surface": "another way out",
+          "entry_id": "v5fbf3ce6"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 8,
+              "end": 17,
+              "surface": "hesitated"
+            },
+            {
+              "start": 72,
+              "end": 80,
+              "surface": "appeared"
+            },
+            {
+              "start": 97,
+              "end": 106,
+              "surface": "suggested"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "geee9f230",
+          "segments": [
+            {
+              "start": 0,
+              "end": 52,
+              "surface": "As they hesitated over whether to turn themselves in"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả hai sự việc đồng thời hoặc cùng tiến triển."
+        },
+        {
+          "entry_id": "ge9e864a4",
+          "segments": [
+            {
+              "start": 23,
+              "end": 52,
+              "surface": "whether to turn themselves in"
+            }
+          ],
+          "context_explanation_vi": "Băn khoăn hoặc lựa chọn có làm gì hay không."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 93,
+              "end": 106,
+              "surface": "and suggested"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        },
+        {
+          "entry_id": "g1b32778e",
+          "segments": [
+            {
+              "start": 107,
+              "end": 142,
+              "surface": "that there might be another way out"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề nội dung sau động từ nhận thức, lời nói, phát hiện."
+        },
+        {
+          "entry_id": "g5218f058",
+          "segments": [
+            {
+              "start": 118,
+              "end": 126,
+              "surface": "might be"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả khả năng không chắc chắn."
+        },
+        {
+          "entry_id": "gd08880f0",
+          "segments": [
+            {
+              "start": 112,
+              "end": 142,
+              "surface": "there might be another way out"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả sự tồn tại của sự vật hoặc phương án."
+        }
+      ],
+      "translation_vi": "Khi họ do dự có nên tự thú hay không, một người đàn ông trung niên xuất hiện trước mặt họ và gợi ý rằng có thể còn một lối thoát khác."
+    },
+    {
+      "id": "s0014",
+      "paragraph_id": "p004",
+      "start": 1411,
+      "end": 1508,
+      "text": "The killing of a petty criminal seemed, at first glance, to be a remarkably straightforward case.",
+      "reading_units": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "killing",
+          "entry_id": "v509e3359"
+        },
+        {
+          "start": 17,
+          "end": 31,
+          "surface": "petty criminal",
+          "entry_id": "v4033d481"
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "surface": "seemed",
+          "entry_id": "v40d33ae4"
+        },
+        {
+          "start": 40,
+          "end": 55,
+          "surface": "at first glance",
+          "entry_id": "v33bf148a"
+        },
+        {
+          "start": 65,
+          "end": 75,
+          "surface": "remarkably",
+          "entry_id": "vaeb6bcf6"
+        },
+        {
+          "start": 76,
+          "end": 96,
+          "surface": "straightforward case",
+          "entry_id": "v273c4ea1"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "seemed"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g61c8b0ab",
+          "segments": [
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "seemed"
+            },
+            {
+              "start": 57,
+              "end": 62,
+              "surface": "to be"
+            }
+          ],
+          "context_explanation_vi": "Có vẻ như làm gì hoặc ở trạng thái nào đó."
+        },
+        {
+          "entry_id": "g2106ac93",
+          "segments": [
+            {
+              "start": 4,
+              "end": 31,
+              "surface": "killing of a petty criminal"
+            }
+          ],
+          "context_explanation_vi": "Cụm of biểu thị quan hệ thuộc về, thành phần hoặc nội dung."
+        }
+      ],
+      "translation_vi": "Thoạt nhìn, việc một tên tội phạm nhỏ bị giết có vẻ là một vụ án hết sức đơn giản."
+    },
+    {
+      "id": "s0015",
+      "paragraph_id": "p004",
+      "start": 1509,
+      "end": 1703,
+      "text": "However, as the police delved deeper into the investigation, they gradually realized that the adversary they were facing this time was likely to be far more formidable than they had anticipated.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "However",
+          "entry_id": "v6d0bb642"
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "police",
+          "entry_id": "vdc85b1f8"
+        },
+        {
+          "start": 23,
+          "end": 41,
+          "surface": "delved deeper into",
+          "entry_id": "v19c73aee"
+        },
+        {
+          "start": 46,
+          "end": 59,
+          "surface": "investigation",
+          "entry_id": "v9921c750"
+        },
+        {
+          "start": 66,
+          "end": 75,
+          "surface": "gradually",
+          "entry_id": "v3dc9ed12"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "surface": "realized",
+          "entry_id": "v794ecf97"
+        },
+        {
+          "start": 94,
+          "end": 103,
+          "surface": "adversary",
+          "entry_id": "v89f6f9f8"
+        },
+        {
+          "start": 114,
+          "end": 120,
+          "surface": "facing",
+          "entry_id": "ve5597153"
+        },
+        {
+          "start": 121,
+          "end": 130,
+          "surface": "this time",
+          "entry_id": "vba84907a"
+        },
+        {
+          "start": 135,
+          "end": 144,
+          "surface": "likely to",
+          "entry_id": "v58355e36"
+        },
+        {
+          "start": 148,
+          "end": 151,
+          "surface": "far",
+          "entry_id": "ve207913f"
+        },
+        {
+          "start": 152,
+          "end": 156,
+          "surface": "more",
+          "entry_id": "vf3ac0959"
+        },
+        {
+          "start": 157,
+          "end": 167,
+          "surface": "formidable",
+          "entry_id": "v57ae9970"
+        },
+        {
+          "start": 182,
+          "end": 193,
+          "surface": "anticipated",
+          "entry_id": "v61fb9e55"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 23,
+              "end": 29,
+              "surface": "delved"
+            },
+            {
+              "start": 76,
+              "end": 84,
+              "surface": "realized"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "geee9f230",
+          "segments": [
+            {
+              "start": 9,
+              "end": 59,
+              "surface": "as the police delved deeper into the investigation"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả hai sự việc đồng thời hoặc cùng tiến triển."
+        },
+        {
+          "entry_id": "g1b32778e",
+          "segments": [
+            {
+              "start": 85,
+              "end": 167,
+              "surface": "that the adversary they were facing this time was likely to be far more formidable"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề nội dung sau động từ nhận thức, lời nói, phát hiện."
+        },
+        {
+          "entry_id": "g0bce9cc6",
+          "segments": [
+            {
+              "start": 90,
+              "end": 130,
+              "surface": "the adversary they were facing this time"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề quan hệ có đại từ làm tân ngữ; có thể lược bỏ."
+        },
+        {
+          "entry_id": "g65dd91b9",
+          "segments": [
+            {
+              "start": 109,
+              "end": 120,
+              "surface": "were facing"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ tiếp diễn: hành động đang diễn ra tại một thời điểm quá khứ."
+        },
+        {
+          "entry_id": "gcbd662f8",
+          "segments": [
+            {
+              "start": 131,
+              "end": 147,
+              "surface": "was likely to be"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả khả năng có thể xảy ra."
+        },
+        {
+          "entry_id": "gb3dffd06",
+          "segments": [
+            {
+              "start": 148,
+              "end": 193,
+              "surface": "far more formidable than they had anticipated"
+            }
+          ],
+          "context_explanation_vi": "Nhấn mạnh sự chênh lệch lớn trong so sánh hơn."
+        },
+        {
+          "entry_id": "g99cd47f5",
+          "segments": [
+            {
+              "start": 178,
+              "end": 193,
+              "surface": "had anticipated"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ hoàn thành: sự việc xảy ra trước một mốc quá khứ khác."
+        }
+      ],
+      "translation_vi": "Tuy nhiên, khi cảnh sát đào sâu điều tra, họ dần nhận ra đối thủ lần này có lẽ đáng gờm hơn nhiều so với dự đoán."
+    },
+    {
+      "id": "s0016",
+      "paragraph_id": "p004",
+      "start": 1704,
+      "end": 1821,
+      "text": "Moreover, the case appeared to have some connection to the string of murders committed over the previous three years.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "Moreover",
+          "entry_id": "v563b09f3"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "case",
+          "entry_id": "v827d6311"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "appeared",
+          "entry_id": "v7b662b21"
+        },
+        {
+          "start": 31,
+          "end": 54,
+          "surface": "have some connection to",
+          "entry_id": "vf0100356"
+        },
+        {
+          "start": 59,
+          "end": 76,
+          "surface": "string of murders",
+          "entry_id": "vd2b9fa94"
+        },
+        {
+          "start": 77,
+          "end": 86,
+          "surface": "committed",
+          "entry_id": "v349b2f55"
+        },
+        {
+          "start": 96,
+          "end": 116,
+          "surface": "previous three years",
+          "entry_id": "va0c09fa3"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 19,
+              "end": 27,
+              "surface": "appeared"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g61c8b0ab",
+          "segments": [
+            {
+              "start": 19,
+              "end": 35,
+              "surface": "appeared to have"
+            }
+          ],
+          "context_explanation_vi": "Có vẻ như làm gì hoặc ở trạng thái nào đó."
+        },
+        {
+          "entry_id": "gb44b0c01",
+          "segments": [
+            {
+              "start": 69,
+              "end": 116,
+              "surface": "murders committed over the previous three years"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề quan hệ rút gọn mang nghĩa bị động."
+        },
+        {
+          "entry_id": "g7f7b9939",
+          "segments": [
+            {
+              "start": 87,
+              "end": 116,
+              "surface": "over the previous three years"
+            }
+          ],
+          "context_explanation_vi": "Trong khoảng thời gian trước một mốc quá khứ."
+        }
+      ],
+      "translation_vi": "Hơn nữa, vụ án dường như có liên hệ với chuỗi án mạng xảy ra trong ba năm trước đó."
+    },
+    {
+      "id": "s0017",
+      "paragraph_id": "p005",
+      "start": 1823,
+      "end": 1981,
+      "text": "Just as the investigation was approaching a dead end, Yan Liang, a renowned expert in the application of logic to criminal investigations, joined the inquiry.",
+      "reading_units": [
+        {
+          "start": 12,
+          "end": 25,
+          "surface": "investigation",
+          "entry_id": "v9921c750"
+        },
+        {
+          "start": 30,
+          "end": 52,
+          "surface": "approaching a dead end",
+          "entry_id": "vea2b2de2"
+        },
+        {
+          "start": 67,
+          "end": 75,
+          "surface": "renowned",
+          "entry_id": "v1483724c"
+        },
+        {
+          "start": 76,
+          "end": 85,
+          "surface": "expert in",
+          "entry_id": "v5e61eaeb"
+        },
+        {
+          "start": 90,
+          "end": 113,
+          "surface": "application of logic to",
+          "entry_id": "v412dcd32"
+        },
+        {
+          "start": 114,
+          "end": 137,
+          "surface": "criminal investigations",
+          "entry_id": "vb965be79"
+        },
+        {
+          "start": 139,
+          "end": 145,
+          "surface": "joined",
+          "entry_id": "v0936134c"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "surface": "inquiry",
+          "entry_id": "v16d51f5b"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gdf110e46",
+          "segments": [
+            {
+              "start": 0,
+              "end": 52,
+              "surface": "Just as the investigation was approaching a dead end"
+            }
+          ],
+          "context_explanation_vi": "Nhấn mạnh đúng vào lúc sự việc đang xảy ra."
+        },
+        {
+          "entry_id": "g65dd91b9",
+          "segments": [
+            {
+              "start": 26,
+              "end": 41,
+              "surface": "was approaching"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ tiếp diễn: hành động đang diễn ra tại một thời điểm quá khứ."
+        },
+        {
+          "entry_id": "gb33b2a4a",
+          "segments": [
+            {
+              "start": 65,
+              "end": 137,
+              "surface": "a renowned expert in the application of logic to criminal investigations"
+            }
+          ],
+          "context_explanation_vi": "Đồng vị: cụm danh từ bổ sung thông tin về người/vật."
+        },
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 139,
+              "end": 145,
+              "surface": "joined"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        }
+      ],
+      "translation_vi": "Đúng lúc cuộc điều tra sắp đi vào ngõ cụt, Nghiêm Lương, chuyên gia nổi tiếng về ứng dụng logic vào điều tra hình sự, tham gia điều tra."
+    },
+    {
+      "id": "s0018",
+      "paragraph_id": "p005",
+      "start": 1982,
+      "end": 2030,
+      "text": "His reputation extended throughout the province.",
+      "reading_units": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "reputation",
+          "entry_id": "v243dce10"
+        },
+        {
+          "start": 15,
+          "end": 34,
+          "surface": "extended throughout",
+          "entry_id": "vfafc8c39"
+        },
+        {
+          "start": 39,
+          "end": 47,
+          "surface": "province",
+          "entry_id": "vf90f0e9a"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 15,
+              "end": 23,
+              "surface": "extended"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 0,
+              "end": 14,
+              "surface": "His reputation"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Danh tiếng của ông lan khắp toàn tỉnh."
+    },
+    {
+      "id": "s0019",
+      "paragraph_id": "p005",
+      "start": 2031,
+      "end": 2193,
+      "text": "Yet as he peeled back the layers of the mystery and drew closer to the truth, he discovered something that sent a shiver down his spine: the killer's true motive.",
+      "reading_units": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "Yet",
+          "entry_id": "v7db07195"
+        },
+        {
+          "start": 10,
+          "end": 21,
+          "surface": "peeled back",
+          "entry_id": "v8ad09d1f"
+        },
+        {
+          "start": 26,
+          "end": 47,
+          "surface": "layers of the mystery",
+          "entry_id": "v1db9bda4"
+        },
+        {
+          "start": 52,
+          "end": 66,
+          "surface": "drew closer to",
+          "entry_id": "v853f84bf"
+        },
+        {
+          "start": 71,
+          "end": 76,
+          "surface": "truth",
+          "entry_id": "v2457d0b6"
+        },
+        {
+          "start": 81,
+          "end": 91,
+          "surface": "discovered",
+          "entry_id": "vc08a4492"
+        },
+        {
+          "start": 92,
+          "end": 101,
+          "surface": "something",
+          "entry_id": "v286fe4f6"
+        },
+        {
+          "start": 107,
+          "end": 135,
+          "surface": "sent a shiver down his spine",
+          "entry_id": "vc2029ce2"
+        },
+        {
+          "start": 141,
+          "end": 147,
+          "surface": "killer",
+          "entry_id": "vca0ced01"
+        },
+        {
+          "start": 150,
+          "end": 161,
+          "surface": "true motive",
+          "entry_id": "v2042153a"
+        }
+      ],
+      "grammar_annotations": [
+        {
+          "entry_id": "geee9f230",
+          "segments": [
+            {
+              "start": 4,
+              "end": 76,
+              "surface": "as he peeled back the layers of the mystery and drew closer to the truth"
+            }
+          ],
+          "context_explanation_vi": "Diễn tả hai sự việc đồng thời hoặc cùng tiến triển."
+        },
+        {
+          "entry_id": "gb5aca38d",
+          "segments": [
+            {
+              "start": 10,
+              "end": 21,
+              "surface": "peeled back"
+            },
+            {
+              "start": 52,
+              "end": 56,
+              "surface": "drew"
+            },
+            {
+              "start": 81,
+              "end": 91,
+              "surface": "discovered"
+            }
+          ],
+          "context_explanation_vi": "Quá khứ đơn: diễn tả sự việc hoặc trạng thái trong quá khứ."
+        },
+        {
+          "entry_id": "g0d8ad218",
+          "segments": [
+            {
+              "start": 48,
+              "end": 56,
+              "surface": "and drew"
+            }
+          ],
+          "context_explanation_vi": "Nối các thành phần có chức năng tương đương."
+        },
+        {
+          "entry_id": "g06459fac",
+          "segments": [
+            {
+              "start": 52,
+              "end": 66,
+              "surface": "drew closer to"
+            }
+          ],
+          "context_explanation_vi": "Tiến gần tới điều gì hoặc gần thực hiện được việc gì; to là giới từ."
+        },
+        {
+          "entry_id": "gc0ce01a8",
+          "segments": [
+            {
+              "start": 102,
+              "end": 135,
+              "surface": "that sent a shiver down his spine"
+            }
+          ],
+          "context_explanation_vi": "Mệnh đề quan hệ có đại từ làm chủ ngữ, bổ nghĩa danh từ."
+        },
+        {
+          "entry_id": "g78264873",
+          "segments": [
+            {
+              "start": 130,
+              "end": 136,
+              "surface": "spine:"
+            }
+          ],
+          "context_explanation_vi": "Dấu hai chấm giới thiệu nội dung cụ thể hoặc lời trích."
+        },
+        {
+          "entry_id": "ga54a0eaa",
+          "segments": [
+            {
+              "start": 141,
+              "end": 161,
+              "surface": "killer's true motive"
+            }
+          ],
+          "context_explanation_vi": "Biểu thị sở hữu hoặc mối liên hệ."
+        }
+      ],
+      "translation_vi": "Thế nhưng khi bóc từng lớp bí ẩn và tiến gần tới sự thật, ông phát hiện điều khiến mình lạnh sống lưng: động cơ thực sự của hung thủ."
+    }
+  ]
+}
