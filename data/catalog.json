@@ -1155,6 +1155,12 @@
           "title": "第3章",
           "file": "data/stories/love-me-if-you-dare/ja-n4-n3/ch03.json",
           "dictionary": "data/stories/love-me-if-you-dare/ja-n4-n3/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第4章",
+          "file": "data/stories/love-me-if-you-dare/ja-n4-n3/ch04.json",
+          "dictionary": "data/stories/love-me-if-you-dare/ja-n4-n3/ch04-dictionary.json"
         }
       ]
     },
@@ -1187,6 +1193,12 @@
           "title": "第3章",
           "file": "data/stories/love-me-if-you-dare/ja-n3-n2/ch03.json",
           "dictionary": "data/stories/love-me-if-you-dare/ja-n3-n2/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第4章",
+          "file": "data/stories/love-me-if-you-dare/ja-n3-n2/ch04.json",
+          "dictionary": "data/stories/love-me-if-you-dare/ja-n3-n2/ch04-dictionary.json"
         }
       ]
     },
@@ -1219,6 +1231,12 @@
           "title": "第3章",
           "file": "data/stories/love-me-if-you-dare/ja-n2-n1/ch03.json",
           "dictionary": "data/stories/love-me-if-you-dare/ja-n2-n1/ch03-dictionary.json"
+        },
+        {
+          "id": "ch04",
+          "title": "第4章",
+          "file": "data/stories/love-me-if-you-dare/ja-n2-n1/ch04.json",
+          "dictionary": "data/stories/love-me-if-you-dare/ja-n2-n1/ch04-dictionary.json"
         }
       ]
     },
