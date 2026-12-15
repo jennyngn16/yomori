@@ -1245,6 +1245,12 @@
           "title": "Chapter 2",
           "file": "data/stories/love-me-if-you-dare/en-a1-a2/ch02.json",
           "dictionary": "data/stories/love-me-if-you-dare/en-a1-a2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3",
+          "file": "data/stories/love-me-if-you-dare/en-a1-a2/ch03.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-a1-a2/ch03-dictionary.json"
         }
       ]
     },
@@ -1271,6 +1277,12 @@
           "title": "Chapter 2",
           "file": "data/stories/love-me-if-you-dare/en-b1/ch02.json",
           "dictionary": "data/stories/love-me-if-you-dare/en-b1/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3",
+          "file": "data/stories/love-me-if-you-dare/en-b1/ch03.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-b1/ch03-dictionary.json"
         }
       ]
     },
@@ -1297,6 +1309,12 @@
           "title": "Chapter 2",
           "file": "data/stories/love-me-if-you-dare/en-b2/ch02.json",
           "dictionary": "data/stories/love-me-if-you-dare/en-b2/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3",
+          "file": "data/stories/love-me-if-you-dare/en-b2/ch03.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-b2/ch03-dictionary.json"
         }
       ]
     },
@@ -1323,6 +1341,12 @@
           "title": "Chapter 2",
           "file": "data/stories/love-me-if-you-dare/en-c1/ch02.json",
           "dictionary": "data/stories/love-me-if-you-dare/en-c1/ch02-dictionary.json"
+        },
+        {
+          "id": "ch03",
+          "title": "Chapter 3",
+          "file": "data/stories/love-me-if-you-dare/en-c1/ch03.json",
+          "dictionary": "data/stories/love-me-if-you-dare/en-c1/ch03-dictionary.json"
         }
       ]
     }
