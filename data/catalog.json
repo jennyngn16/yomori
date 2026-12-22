@@ -150,6 +150,12 @@
           "title": "第14章",
           "file": "data/stories/suspect-x/ja-n4-n3/ch14.json",
           "dictionary": "data/stories/suspect-x/ja-n4-n3/ch14-dictionary.json"
+        },
+        {
+          "id": "ch15",
+          "title": "第15章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch15.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch15-dictionary.json"
         }
       ]
     },
@@ -247,6 +253,12 @@
           "title": "第14章",
           "file": "data/stories/suspect-x/ja-n3-n2/ch14.json",
           "dictionary": "data/stories/suspect-x/ja-n3-n2/ch14-dictionary.json"
+        },
+        {
+          "id": "ch15",
+          "title": "第15章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch15.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch15-dictionary.json"
         }
       ]
     },
@@ -344,6 +356,12 @@
           "title": "第14章",
           "file": "data/stories/suspect-x/ja-n2-n1/ch14.json",
           "dictionary": "data/stories/suspect-x/ja-n2-n1/ch14-dictionary.json"
+        },
+        {
+          "id": "ch15",
+          "title": "第15章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch15.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch15-dictionary.json"
         }
       ]
     },
