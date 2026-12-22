@@ -132,6 +132,24 @@
           "title": "第11章",
           "file": "data/stories/suspect-x/ja-n4-n3/ch11.json",
           "dictionary": "data/stories/suspect-x/ja-n4-n3/ch11-dictionary.json"
+        },
+        {
+          "id": "ch12",
+          "title": "第12章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch12.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch12-dictionary.json"
+        },
+        {
+          "id": "ch13",
+          "title": "第13章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch13.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch13-dictionary.json"
+        },
+        {
+          "id": "ch14",
+          "title": "第14章",
+          "file": "data/stories/suspect-x/ja-n4-n3/ch14.json",
+          "dictionary": "data/stories/suspect-x/ja-n4-n3/ch14-dictionary.json"
         }
       ]
     },
@@ -211,6 +229,24 @@
           "title": "第11章",
           "file": "data/stories/suspect-x/ja-n3-n2/ch11.json",
           "dictionary": "data/stories/suspect-x/ja-n3-n2/ch11-dictionary.json"
+        },
+        {
+          "id": "ch12",
+          "title": "第12章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch12.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch12-dictionary.json"
+        },
+        {
+          "id": "ch13",
+          "title": "第13章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch13.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch13-dictionary.json"
+        },
+        {
+          "id": "ch14",
+          "title": "第14章",
+          "file": "data/stories/suspect-x/ja-n3-n2/ch14.json",
+          "dictionary": "data/stories/suspect-x/ja-n3-n2/ch14-dictionary.json"
         }
       ]
     },
@@ -290,6 +326,24 @@
           "title": "第11章",
           "file": "data/stories/suspect-x/ja-n2-n1/ch11.json",
           "dictionary": "data/stories/suspect-x/ja-n2-n1/ch11-dictionary.json"
+        },
+        {
+          "id": "ch12",
+          "title": "第12章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch12.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch12-dictionary.json"
+        },
+        {
+          "id": "ch13",
+          "title": "第13章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch13.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch13-dictionary.json"
+        },
+        {
+          "id": "ch14",
+          "title": "第14章",
+          "file": "data/stories/suspect-x/ja-n2-n1/ch14.json",
+          "dictionary": "data/stories/suspect-x/ja-n2-n1/ch14-dictionary.json"
         }
       ]
     },
